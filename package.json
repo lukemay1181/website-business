@@ -1,0 +1,1 @@
+{"name":"website-business","private":true,"type":"module","scripts":{"build":"esbuild vendor-entry.js --bundle --minify --format=esm --outfile=vendor.js"},"dependencies":{"@supabase/supabase-js":"2.121.0"},"devDependencies":{"esbuild":"0.28.2"}}

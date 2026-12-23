@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Website Business · Workspace</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <section id="login" class="auth-shell">
+    <div class="auth-box">
+      <div class="brand"><span class="brand-icon">WB</span><div><strong>Website Business</strong><small>Private workspace</small></div></div>
+      <h1>Sign in</h1><p class="muted">Manage your website clients, projects and payments.</p>
+      <form id="login-form">
+        <label>Email<input type="email" name="email" autocomplete="username" required placeholder="you@example.com"></label>
+        <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+        <button type="submit" class="primary full">Sign in</button>
+        <p class="error" id="login-error" role="alert"></p>
+      </form>
+    </div>
+  </section>
+  <div id="workspace" hidden>
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-icon">WB</span><div><strong>Website Business</strong><small>Private workspace</small></div></div>
+      <nav id="nav" aria-label="Workspace"></nav>
+      <div class="sidebar-bottom"><span id="account-email" class="muted"></span><button class="quiet" id="logout">Sign out</button></div>
+    </aside>
+    <main>
+      <header class="topbar"><button id="mobile-nav" class="quiet menu-button" aria-label="Open navigation" aria-expanded="false">☰</button><span id="breadcrumb">Overview</span><span class="save-indicator" id="sync-state">Connected</span></header>
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+  <dialog id="editor"><form id="record-form"><div class="dialog-header"><div><h2 id="editor-title"></h2><p class="muted" id="editor-subtitle"></p></div><button class="quiet" type="button" data-close aria-label="Close">✕</button></div><div class="fields" id="fields"></div><p id="editor-error" class="error" role="alert"></p><div class="dialog-footer"><button type="button" class="quiet" data-close>Cancel</button><button type="submit" class="primary" id="save-record">Save record</button></div></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
